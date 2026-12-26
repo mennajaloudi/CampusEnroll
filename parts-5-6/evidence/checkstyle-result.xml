@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="9.3">
+<file name="WORKSPACE/source/CampusEnroll/src/main/java/campusenroll/Course.java">
+</file>
+<file name="WORKSPACE/source/CampusEnroll/src/main/java/campusenroll/Student.java">
+</file>
+<file name="WORKSPACE/source/CampusEnroll/src/main/java/campusenroll/RegistrationService.java">
+</file>
+<file name="WORKSPACE/source/CampusEnroll/src/main/java/campusenroll/Main.java">
+</file>
+<file name="WORKSPACE/source/CampusEnroll/src/test/java/campusenroll/RegistrationScenarios.java">
+</file>
+<file name="WORKSPACE/source/CampusEnroll/src/test/java/campusenroll/RegistrationServiceTest.java">
+</file>
+<file name="WORKSPACE/source/CampusEnroll/src/test/java/campusenroll/StandaloneTests.java">
+</file>
+</checkstyle>

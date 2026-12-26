@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="JUnit Jupiter" tests="9" skipped="0" failures="0" errors="0" time="0.054" timestamp="2026-12-25T23:02:47">
+<testcase name="invalidInput()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:invalidInput()]
+display-name: invalidInput()
+</system-out>
+</testcase>
+<testcase name="duplicateIds()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:duplicateIds()]
+display-name: duplicateIds()
+</system-out>
+</testcase>
+<testcase name="unknownStudent()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:unknownStudent()]
+display-name: unknownStudent()
+</system-out>
+</testcase>
+<testcase name="addAndListCourse()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:addAndListCourse()]
+display-name: addAndListCourse()
+</system-out>
+</testcase>
+<testcase name="unknownCourse()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:unknownCourse()]
+display-name: unknownCourse()
+</system-out>
+</testcase>
+<testcase name="fullCourse()" classname="campusenroll.RegistrationServiceTest" time="0.015">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:fullCourse()]
+display-name: fullCourse()
+</system-out>
+</testcase>
+<testcase name="duplicateRegistration()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:duplicateRegistration()]
+display-name: duplicateRegistration()
+</system-out>
+</testcase>
+<testcase name="successfulRegistration()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:successfulRegistration()]
+display-name: successfulRegistration()
+</system-out>
+</testcase>
+<testcase name="addStudent()" classname="campusenroll.RegistrationServiceTest" time="0">
+<system-out>
+unique-id: [engine:junit-jupiter]/[class:campusenroll.RegistrationServiceTest]/[method:addStudent()]
+display-name: addStudent()
+</system-out>
+</testcase>
+<system-out>
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+</system-out>
+</testsuite>
