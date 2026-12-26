@@ -1,0 +1,46 @@
+CAMPUSENROLL | Student Course Registration
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Student ID: Student name: Student added.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Student ID: Student name: Student added.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Course ID: Course title: Capacity: Course added.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Course ID: Course title: Capacity: Course added.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: SE101 | Software Engineering | seats left: 1
+CS102 | Programming | seats left: 2
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Student ID: Course ID: Registration successful.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Student ID: Course ID: Error: Student already registered.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Student ID: Course ID: Error: Course is full.
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Student ID: SE101 | Software Engineering | seats left: 0
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: CS102 | Programming | seats left: 2
+
+1 Add student | 2 Add course | 3 Available courses
+4 Register student | 5 Student's courses | 0 Exit
+Choice: Goodbye.

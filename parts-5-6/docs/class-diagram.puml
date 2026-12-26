@@ -1,0 +1,26 @@
+@startuml
+class Student {
+  +id : String
+  +name : String
+}
+class Course {
+  +id : String
+  +title : String
+  +capacity : int
+}
+class RegistrationService {
+  +addStudent(student)
+  +addCourse(course)
+  +availableCourses()
+  +seatsLeft(courseId)
+  +register(studentId, courseId)
+  +registeredCourses(studentId)
+}
+class Main {
+  +main(args)
+}
+Main --> RegistrationService : uses
+RegistrationService "1" o-- "0..*" Student : manages
+RegistrationService "1" o-- "0..*" Course : manages
+Student "0..*" -- "0..*" Course : registers in
+@enduml

@@ -1,0 +1,11 @@
+Compiler lint: PASS (-Xlint:all -Werror)
+PASS  TC01  addStudent
+PASS  TC02  addAndListCourse
+PASS  TC03  successfulRegistration
+PASS  TC04  duplicateRegistration
+PASS  TC05  unknownStudent
+PASS  TC06  unknownCourse
+PASS  TC07  fullCourse
+PASS  TC08  duplicateIds
+PASS  TC09  invalidInput
+Tests: 9 | Passed: 9 | Failed: 0
